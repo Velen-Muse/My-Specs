@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Gaming Rig | My PC Showcase</title>
+<meta name="description" content="Ryzen 7 7700X, RTX 2060 and 32GB DDR5: my personal gaming PC.">
+<link rel="icon" href="assets/images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <a class="brand" href="#home">My PC Showcase</a>
+ <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav" aria-label="Main">
+  <a href="#home">Home</a><a href="#specifications">Specifications</a><a href="#storage">Storage</a><a href="#performance">Performance</a><a href="#setup">Setup</a><a href="#about">About</a>
+ </nav>
+ <button id="theme" aria-pressed="false">Light mode</button>
+</header>
+<main id="main">
+
+<section id="home" class="hero">
+ <div>
+  <p class="status"><i></i>SYSTEM ONLINE</p>
+  <h1>MY GAMING RIG</h1>
+  <p class="lead">Built for performance. Designed for gaming.</p>
+  <a class="btn solid" href="#specifications">View specifications</a>
+  <a class="btn" href="#storage">View storage</a>
+ </div>
+ <svg class="tower" viewBox="0 0 420 460" role="img" aria-label="Illustration of a gaming PC with glowing fans, memory and graphics card">
+  <defs><symbol id="fan" viewBox="-50 -50 100 100"><circle r="47" class="ring"/><g class="blades"><path id="b" d="M0-8C8-42 34-34 36-22 22-22 12-12 7-2Z"/><use href="#b" transform="rotate(72)"/><use href="#b" transform="rotate(144)"/><use href="#b" transform="rotate(216)"/><use href="#b" transform="rotate(288)"/></g><circle r="10" class="ring"/></symbol></defs>
+  <rect class="case" x="12" y="10" width="396" height="426" rx="22"/>
+  <rect class="board" x="38" y="38" width="260" height="290" rx="8"/>
+  <path class="trace" d="M55 300V220H95M285 60H230V100M60 60H100V90"/>
+  <use href="#fan" x="90" y="75" width="120" height="120"/>
+  <g class="ram"><rect x="232" y="70" width="10" height="135"/><rect x="250" y="70" width="10" height="135"/></g>
+  <rect class="gpu" x="38" y="232" width="300" height="76" rx="10"/>
+  <use href="#fan" x="70" y="238" width="64" height="64"/><use href="#fan" x="160" y="238" width="64" height="64"/>
+  <text x="248" y="275">RTX 2060</text>
+  <use href="#fan" x="325" y="40" width="70" height="70"/><use href="#fan" x="325" y="120" width="70" height="70"/>
+  <rect class="board" x="30" y="350" width="360" height="68" rx="8"/>
+  <path class="trace" d="M50 370h90M50 384h90M50 398h90"/>
+  <path class="case" d="M50 436v14h50v-14M320 436v14h50v-14"/>
+ </svg>
+</section>
+
+<section id="specifications">
+ <h2>Specifications</h2>
+ <div class="grid specs">
+  <article class="card wide"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 14h36v36H14zM24 24h16v16H24zM20 14V5M32 14V5M44 14V5M20 59v-9M32 59v-9M44 59v-9M5 20h9M5 32h9M5 44h9M50 20h9M50 32h9M50 44h9"/></svg><p>Processor</p><h3>AMD Ryzen 7 7700X</h3><ul><li>8 cores / 16 threads</li><li>AM5 platform</li></ul></article>
+  <article class="card wide"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 10v44M6 18h54v26H6M14 44v6h24v-6"/><circle cx="21" cy="31" r="9"/><circle cx="45" cy="31" r="9"/></svg><p>Graphics card</p><h3>NVIDIA GeForce RTX 2060</h3><ul><li>6GB GDDR6 VRAM</li></ul></article>
+  <article class="card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 20h56v22H4zM12 26h8v10h-8zM28 26h8v10h-8zM44 26h8v10h-8zM10 42v6M22 42v6M34 42v6M46 42v6"/></svg><p>Memory</p><h3>32GB DDR5</h3><ul><li>6000 MT/s</li></ul></article>
+  <article class="card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6h48v52H8zM18 14h18v18H18zM44 12v24M50 12v24M14 42h36M14 50h24"/></svg><p>Motherboard</p><h3>ASUS B850 MAX GAMING WIFI W</h3><ul><li>AMD AM5</li><li>ATX form factor</li></ul></article>
+  <article class="card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 22h52v20H4zM56 26h4v12h-4M12 27h14v10H12zM32 27h16v10H32z"/></svg><p>Primary storage</p><h3>Predator SSD GM9</h3><ul><li>1TB, model BM555BEN</li><li>Operating system and boot drive</li></ul></article>
+ </div>
+</section>
+
+<section id="storage">
+ <h2>Storage</h2>
+ <ol class="drives">
+  <li class="card main"><h3>Predator SSD GM9</h3><dl><dt>Capacity</dt><dd>1TB</dd><dt>Type</dt><dd>SSD</dd><dt>Purpose</dt><dd>Operating system / boot</dd></dl></li>
+  <li class="card"><h3>Previous boot drive</h3><dl><dt>Capacity</dt><dd>Not confirmed</dd><dt>Type</dt><dd>Not confirmed</dd><dt>Purpose</dt><dd>Minecraft</dd></dl></li>
+  <li class="card"><h3>Previous Minecraft drive</h3><dl><dt>Capacity</dt><dd>Not confirmed</dd><dt>Type</dt><dd>Not confirmed</dd><dt>Purpose</dt><dd>Games</dd></dl></li>
+ </ol>
+</section>
+
+<section id="performance">
+ <h2>Performance</h2>
+ <div class="grid">
+  <article class="card"><h3>CPU</h3><p>Ryzen 7 7700X, 8 cores and 16 threads.</p></article>
+  <article class="card"><h3>GPU</h3><p>GeForce RTX 2060 with 6GB GDDR6.</p></article>
+  <article class="card"><h3>RAM</h3><p>32GB DDR5 at 6000 MT/s.</p></article>
+ </div>
+ <h3 class="sub">Gaming benchmarks</h3>
+ <div class="scroll"><table><thead><tr><th>Game or test</th><th>Settings</th><th>Result</th></tr></thead><tbody id="bench"></tbody></table></div>
+</section>
+
+<section id="setup">
+ <h2>The rest of the setup</h2>
+ <div class="grid four" id="gear"></div>
+</section>
+
+<section id="about">
+ <h2>About</h2>
+ <p class="about">This is my personal gaming rig. A system built around AMD Ryzen processing, NVIDIA graphics and high-speed DDR5 memory. This page documents the hardware that powers my gaming and projects.</p>
+</section>
+</main>
+<footer>
+ <strong>My PC Showcase</strong>
+ <span>&copy; <span id="year"></span></span>
+ <a href="https://github.com/" rel="noopener">GitHub</a>
+ <span>Powered by HTML, CSS &amp; JavaScript</span>
+</footer>
+<a id="top" href="#home" aria-label="Back to top">↑</a>
+<script src="js/script.js"></script>
+</body>
+</html>
